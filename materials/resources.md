@@ -1,6 +1,6 @@
 # Resources
 
-Where to go, by subject. Use these to check your own work and practise, not to copy answers.
+Where to go, by subject. Use these to check your own work and practise. Your choice what you look at and when.
 
 ## Part 1: Sri Lakshmi's recommendations
 
@@ -45,7 +45,7 @@ How to use them together: learn a topic (Seneca or CGP), practise (Dr Frost for 
 
 ### Gizmo and NotebookLM: how to use them
 
-- Use them to test yourself, not to write answers for you. Upload your own notes or the teacher's topic sheet, then ask for flashcards or questions.
+- Use them to test yourself, or ask for summaries and answers whenever you want them. Upload your own notes or the teacher's topic sheet, then ask for flashcards or questions.
 - If you get one wrong, go back to your book or notes for that bit before trying again.
 
 ### Past papers and mark schemes: where to find them
